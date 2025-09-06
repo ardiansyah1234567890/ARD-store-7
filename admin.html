@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin - ARD Store</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div id="login-box">
+    <h2>Login Admin</h2>
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+    <button onclick="adminLogin()">Login</button>
+    <p id="login-error" style="color:red;"></p>
+  </div>
+
+  <div id="admin-panel" style="display:none;">
+    <h2>Panel Admin</h2>
+    <select id="game-select">
+      <option value="freefire">Free Fire</option>
+      <option value="mobilelegend">Mobile Legend</option>
+    </select>
+    <button onclick="loadAdminAccounts()">Lihat Akun</button>
+
+    <div id="add-form">
+      <input type="text" id="title" placeholder="Judul akun">
+      <input type="text" id="rank" placeholder="Rank">
+      <input type="number" id="level" placeholder="Level">
+      <input type="number" id="skins" placeholder="Jumlah Skin">
+      <input type="number" id="diamond" placeholder="Jumlah Diamond">
+      <input type="number" id="price" placeholder="Harga (Rp)">
+      <input type="file" id="images" multiple>
+      <button onclick="addAccount()">Tambah Akun</button>
+    </div>
+
+    <h3>Daftar Akun</h3>
+    <div id="admin-accounts" class="grid"></div>
+  </div>
+</body>
+</html>
